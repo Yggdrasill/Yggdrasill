@@ -1,3 +1,3 @@
-Programmer with a strong interest in low-level development and programming. I primarily write code in C, C++, and Python, but I am also comfortable with x86 assembly. Currently studying Computing & IT and Mathematics with The Open University in the UK.
+Programmer focussed mostly on low-level software and systems programming. Primary languages are C/C++ and Python. Some (x86) assembly required. Currently studying Computing & IT and Mathematics with The Open University in the UK.
 
 My biggest project is my own x86 bootloader (and eventually kernel) written in C and x86 assembly, which can be found [here](https://github.com/Yggdrasill/kernel). Besides writing various utilities and tools, I have contributed to upstream [DevilutionX](https://github.com/diasurgical/DevilutionX/pulls?q=is%3Apr+is%3Amerged+author%3AYggdrasill) and [Bochs](https://github.com/bochs-emu/Bochs/pulls?q=is%3Apr+is%3Amerged+author%3AYggdrasill).
